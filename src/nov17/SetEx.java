@@ -53,5 +53,11 @@ public class SetEx {
         System.out.println(uniqueEmplyees);
 
 
+        System.out.println(employees.hashCode());
+        String s = "hello";
+        System.out.println(s.hashCode());
+        System.out.println(s.hashCode());
+
+
     }
 }
